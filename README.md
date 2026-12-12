@@ -14,4 +14,4 @@ https://www.kaggle.com/datasets/ahmeduzaki/insider-threat-dataset-for-corporate-
 ## How to run
 Open the notebook in Google Colab, run all cells, and upload the CSV file when asked.
 
-Author: Cephas Sarpak (26015882)
+Author: (26015882)
